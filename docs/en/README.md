@@ -1,18 +1,65 @@
 # RNDI-Nexus
 
-## Public Whitepaper
+## Incentivized Distributed Neural Network
 
 > Artificial Intelligence for Everyone. No corporations. No censorship. No limits.
 
 ---
 
-## What is RNDI-Nexus?
+## What is RNDI?
 
-**RNDI-Nexus** is a network where thousands of computers worldwide collaborate to give you access to high-quality artificial intelligence.
+**RNDI** stands for **Incentivized Distributed Neural Network**. Each word represents a fundamental pillar of our protocol:
+
+- **Neural Network**: Access to advanced AI models for inference
+- **Distributed**: Thousands of nodes worldwide, no central point of control
+- **Incentivized**: Economic system that rewards quality and penalizes misbehavior
+
+**RNDI-Nexus** is the implementation of this vision: a network where thousands of computers collaborate to give you access to high-quality artificial intelligence, without any corporation controlling the system.
+
+### The Vision in a Nutshell
 
 There's no single company controlling everything. No central server that can fail or censor you. Just a global network of participants who earn by helping you.
 
 > **Think of it like Uber, but for AI.** Instead of one giant company with its own servers, there are thousands of people offering the service.
+
+---
+
+## 📚 Documentation
+
+### 🎯 Where to Start
+
+Choose your profile to find the most relevant information:
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                    CHOOSE YOUR PATH                         │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  👤 I'M A USER       🖥️ I'M TECHNICAL    💰 I'M AN INVESTOR│
+│  Want to use AI      Want to operate     Want to invest    │
+│                                                             │
+│  → How to Participate → How to Participate → Tokenomics    │
+│  → Security           → Security           → Comparison    │
+│  → Blockchain Basics  → Comparison         → Risks         │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+```
+
+### 📖 Main Guides
+
+| Document | Description | For Whom |
+|----------|-------------|----------|
+| 🔐 **[Security and Privacy](./security-and-privacy.md)** | How RNDI protects your privacy through fragmentation and cross-verification | Everyone |
+| 🚀 **[How to Participate](./how-to-participate.md)** | Complete guide for users, operators, and investors. Requirements, costs, and earnings | Everyone |
+| ⚖️ **[Comparison and Advantages](./comparison-and-advantages.md)** | RNDI vs centralized solutions. Ideal use cases and honest limitations | Users, Investors |
+| 💰 **[Tokenomics](./tokenomics.md)** | $RNDI token economics: distribution, deflation, governance, and projections | Investors, Operators |
+| 🧱 **[Blockchain Concepts](./blockchain-concepts.md)** | Simple explanation of blockchain, smart contracts, wallets, and decentralization | Beginners |
+
+### 🎓 Additional Resources
+
+- **[FAQ](./faq.md)** - Answers to common questions
+- **[Roadmap](../../ROADMAP.md)** - Project milestones and progress
+<!-- - **[Glossary](./glossary.md)** - Technical terms explained (coming soon) -->
 
 ---
 
@@ -172,33 +219,60 @@ Our progress is measured in achievements, not dates.
 
 We're building the future of AI. There's room for everyone:
 
-| Role | Action |
-|------|--------|
-| 🙋 User | Try the network when available |
-| 🖥️ Operator | Prepare your hardware to earn |
-| 💻 Developer | Contribute to the code |
-| 💼 Investor | Participate in the rounds |
+| Role | Action | Next Step |
+|------|--------|-----------|
+| 🙋 **User** | Try the network when available | [Read How to Participate](./how-to-participate.md) |
+| 🖥️ **Operator** | Prepare your hardware to earn | [See Technical Requirements](./how-to-participate.md#as-a-node-operator) |
+| 💻 **Developer** | Contribute to the code | [GitHub](https://github.com/rndi-nexus) (coming soon) |
+| 💼 **Investor** | Participate in the rounds | [Read Tokenomics](./tokenomics.md) |
 
-### Community
+### 🌐 Community and Resources
 
-| Channel | Link |
-|---------|------|
-| 🌐 Website | Coming soon |
-| 💬 Discord | Coming soon |
-| 🐦 Twitter | Coming soon |
-| 📧 Email | Coming soon |
+| Channel | Description | Link |
+|---------|-------------|------|
+| 🌐 **Website** | Official project site | Coming soon |
+| 💬 **Discord** | Community, support, and announcements | Coming soon |
+| 🐦 **Twitter** | News and updates | Coming soon |
+| 📧 **Email** | Direct contact | Coming soon |
+| 💻 **GitHub** | Open source code | Coming soon |
+| 📖 **Docs** | Complete technical documentation | Coming soon |
+
+---
+
+## ⚠️ Disclaimer
+
+**IMPORTANT:** RNDI-Nexus is in active development.
+
+- There are no guarantees of return on investment
+- Numbers and projections are estimates
+- The project may change before launch
+- Only invest what you can afford to lose
+- Consult with professionals before important decisions
+
+Read the [complete disclaimer in Tokenomics](./tokenomics.md#legal-disclaimer).
 
 ---
 
 ## More Information
 
-- 💰 [Detailed Tokenomics](./tokenomics.md)
-- ❓ [FAQ](./faq.md)
-- 📄 [Executive Summary](./summary.md)
+### Essential Documentation
+
+- 🔐 [Security and Privacy](./security-and-privacy.md) - How we protect your data
+- 🚀 [How to Participate](./how-to-participate.md) - Complete participation guide
+- ⚖️ [Comparison and Advantages](./comparison-and-advantages.md) - RNDI vs alternatives
+- 💰 [Detailed Tokenomics](./tokenomics.md) - Protocol economics
+- 🧱 [Blockchain Concepts](./blockchain-concepts.md) - Fundamentals explained
+
+### Technical Resources
+
+- 📄 [Technical Whitepaper](../../technical/) - Complete specifications (coming soon)
+- 🔧 [API Documentation](../../api/) - For developers (coming soon)
+- 📊 [Dashboard](https://dashboard.rndi.network) - Real-time metrics (coming soon)
 
 ---
 
 <p align="center">
-  <strong>RNDI-Nexus</strong><br>
-  <em>The future of AI is distributed</em>
+  <strong>RNDI - Incentivized Distributed Neural Network</strong><br>
+  <em>The future of AI is distributed</em><br><br>
+  <sub>Last updated: December 2025</sub>
 </p>
