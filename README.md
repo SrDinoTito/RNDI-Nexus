@@ -116,10 +116,10 @@ Join the conversation:
 
 | Channel | Link |
 |---------|------|
-| 🌐 Website | [rndi.network](https://rndi.network) |
-| 💬 Discord | [discord.gg/rndi](https://discord.gg/rndi) |
-| 🐦 Twitter | [@rndi_network](https://twitter.com/rndi_network) |
-| 📧 Email | contact@rndi.network |
+| 🌐 Website | Coming soon |
+| 💬 Discord | Coming soon |
+| 🐦 Twitter | Coming soon |
+| 📧 Email | Coming soon |
 
 ---
 
@@ -130,7 +130,7 @@ This project uses the [Business Source License 1.1](LICENSE).
 **What does it mean?**
 - ✅ Personal and non-commercial use: **free**
 - ✅ Learning and experimenting: **free**
-- 💼 Commercial use: requires license → [licensing@rndi.network](mailto:licensing@rndi.network)
+- 💼 Commercial use: requires license → Coming soon
 - 📅 In 4 years it becomes Apache 2.0 (fully free)
 
 ---
@@ -235,10 +235,10 @@ Nuestro progreso se mide en logros, no en fechas.
 
 | Canal | Link |
 |-------|------|
-| 🌐 Website | [rndi.network](https://rndi.network) |
-| 💬 Discord | [discord.gg/rndi](https://discord.gg/rndi) |
-| 🐦 Twitter | [@rndi_network](https://twitter.com/rndi_network) |
-| 📧 Email | contact@rndi.network |
+| 🌐 Website | Próximamente |
+| 💬 Discord | Próximamente |
+| 🐦 Twitter | Próximamente |
+| 📧 Email | Próximamente |
 
 ---
 
@@ -249,7 +249,7 @@ Este proyecto usa la [Business Source License 1.1](LICENSE).
 **¿Qué significa?**
 - ✅ Uso personal y no comercial: **libre**
 - ✅ Aprender y experimentar: **libre**
-- 💼 Uso comercial: requiere licencia → [licensing@rndi.network](mailto:licensing@rndi.network)
+- 💼 Uso comercial: requiere licencia → Próximamente
 - 📅 En 4 años se convierte en Apache 2.0 (totalmente libre)
 
 ---

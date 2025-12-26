@@ -113,10 +113,10 @@
 
 | Canal | Link |
 |-------|------|
-| 🌐 Website | rndi.network |
-| 💬 Discord | discord.gg/rndi |
-| 🐦 Twitter | @rndi_network |
-| 📧 Email | contact@rndi.network |
+| 🌐 Website | Próximamente |
+| 💬 Discord | Próximamente |
+| 🐦 Twitter | Próximamente |
+| 📧 Email | Próximamente |
 
 ---
 

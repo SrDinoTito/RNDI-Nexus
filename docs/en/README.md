@@ -183,10 +183,10 @@ We're building the future of AI. There's room for everyone:
 
 | Channel | Link |
 |---------|------|
-| 🌐 Website | [rndi.network](https://rndi.network) |
-| 💬 Discord | [discord.gg/rndi](https://discord.gg/rndi) |
-| 🐦 Twitter | [@rndi_network](https://twitter.com/rndi_network) |
-| 📧 Email | contact@rndi.network |
+| 🌐 Website | Coming soon |
+| 💬 Discord | Coming soon |
+| 🐦 Twitter | Coming soon |
+| 📧 Email | Coming soon |
 
 ---
 

@@ -177,8 +177,8 @@ La red es agnóstica al modelo. Lo que importa es la calidad del resultado.
 
 ### ¿Dónde pido ayuda?
 
-- Discord: canales de soporte
-- Email: support@rndi.network
+- Discord: Próximamente
+- Email: Próximamente
 
 ### ¿Cómo contribuyo?
 

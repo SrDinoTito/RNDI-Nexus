@@ -177,8 +177,8 @@ The network is model-agnostic. What matters is the quality of the result.
 
 ### Where do I get help?
 
-- Discord: support channels
-- Email: support@rndi.network
+- Discord: Coming soon
+- Email: Coming soon
 
 ### How do I contribute?
 

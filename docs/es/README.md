@@ -183,10 +183,10 @@ Estamos construyendo el futuro de la IA. Hay lugar para todos:
 
 | Canal | Link |
 |-------|------|
-| 🌐 Website | [rndi.network](https://rndi.network) |
-| 💬 Discord | [discord.gg/rndi](https://discord.gg/rndi) |
-| 🐦 Twitter | [@rndi_network](https://twitter.com/rndi_network) |
-| 📧 Email | contact@rndi.network |
+| 🌐 Website | Próximamente |
+| 💬 Discord | Próximamente |
+| 🐦 Twitter | Próximamente |
+| 📧 Email | Próximamente |
 
 ---
 
